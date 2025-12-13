@@ -54,14 +54,13 @@
 
 و قرن بين النماذج عن طريق متوسط الخطأ و مربع متوسط الخطأ و ما شابه و كانت النتائج :
 
-![[Pasted image ٢٠٢٥١٢١٣٠٤٥٩٥٩.png]]
+<Figure size 1400x800 with 4 Axes><img width="1387" height="790" alt="image" src="https://github.com/user-attachments/assets/fc559b5c-df4c-447d-8eb0-23f070772d18" />
+
+لتجربة أفضل نموذج منهم انظر هذا [المشروع](github.com/baselCS/student_performance_app) 
 
 
 
 
-
-
-بالتأكيد، إليك الترجمة الإنجليزية للنص المصحح الذي قمت بمراجعته، مع استخدام المصطلحات الإنجليزية الأساسية والدقيقة:
 
 ---
 
@@ -121,3 +120,10 @@ Six different models were trained on the data:
 * **Simple Neural Network (ANN)**.
 
 The models were compared using metrics such as Mean Absolute Error (MAE), Mean Squared Error (MSE), and similar metrics. The results were:
+
+
+
+<Figure size 1400x800 with 4 Axes><img width="1387" height="790" alt="image" src="https://github.com/user-attachments/assets/0fde5ec0-2ec6-4454-8192-efee2210f57c" />
+
+
+to test the best model go to [reop](github.com/baselCS/student_performance_app)
